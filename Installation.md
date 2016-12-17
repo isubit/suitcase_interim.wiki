@@ -30,3 +30,4 @@ WIP
 1. Set your site administration theme to Seven
 1. Visit admin/appearance/settings/suitcase_interim to configure your site header
 1. Visit admin/structure/block and place the Search Form block in the Search region
+1. If you want the front panel page that used to be included with suitcase_config, you will need to download the [suitcase_interim_frontpanel](https://github.com/isubit/suitcase_interim_frontpanel) module to your sites/all/modules folder  
