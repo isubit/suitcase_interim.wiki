@@ -1,3 +1,5 @@
+WIP
+
 1. Disable the suitcase theme and suitcase_config module
 1. Uninstall the suitcase_config module
 1. Completely delete the suitcase theme and suitcase_config module from your site repository
