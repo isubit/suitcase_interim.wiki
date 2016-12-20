@@ -1,4 +1,16 @@
+## Installing on a fresh installation of Drupal
+
+1. Download the [Omega base theme (7.x-3.x-dev)](https://ftp.drupal.org/files/projects/omega-7.x-3.x-dev.zip) to your sites/all/themes folder
+1. Download suitcase_interim to your sites/all/themes folder
+1. In your browser, navigate to Administration / Appearance, click "Enable and set default" under Suitcase Interim.
+1. On that same page, set your site administration theme to Seven and save.
+1. Visit Administration / Appearance / Settings / Suitcase Interim to configure your site header
+1. Visit Administration / Structure / Block and place the Search Form block in the Search region
+1. If you want the front panel page that used to be included with suitcase_config, you will need to download the [suitcase_interim_frontpanel](https://github.com/isubit/suitcase_interim_frontpanel) module to your sites/all/modules folder
+
 ## Upgrading from Suitcase
+
+There is no upgrade path to Suitcase Interim for current Suitcase users. Current Suitcase users should follow the instructions below to completely uninstall Suitcase and then follow the installation instructions for Suitcase Interim.
 
 1. Disable the suitcase theme and suitcase_config module
 1. Uninstall the suitcase_config module
@@ -28,13 +40,3 @@
    * site_wordmark_fid
    * theme_suitcase_interim_settings
    * theme_suitcase_settings
-1. Download suitcase_interim to your sites/all/themes folder
-1. Enable the suitcase_interim theme and set it as your default
-1. Set your site administration theme to Seven
-1. Visit admin/appearance/settings/suitcase_interim to configure your site header
-1. Visit admin/structure/block and place the Search Form block in the Search region
-1. If you want the front panel page that used to be included with suitcase_config, you will need to download the [suitcase_interim_frontpanel](https://github.com/isubit/suitcase_interim_frontpanel) module to your sites/all/modules folder
-
-## Installing on a fresh installation of Drupal
-1. Download the [Omega base theme (7.x-3.x-dev)](https://ftp.drupal.org/files/projects/omega-7.x-3.x-dev.zip)
-1. When you are done, you should have sites/all/themes/omega and sites/all/themes/suitcase_interim. In your browser, navigate to Administration / Appearance, click "Enable and set default" under Suitcase Interim. Then modify Settings for Suitcase Interim.
