@@ -1,1 +1,0 @@
-TODO: Document bundled panels layouts
