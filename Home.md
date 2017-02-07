@@ -1,3 +1,20 @@
 Welcome to the suitcase wiki!
 
 This wiki documents theming features available in suitcase_interim.
+
+## Setup
+
+* [Installation](https://github.com/isubit/suitcase_interim/wiki/Installation)
+
+## Features
+
+* [Dropdown Menus](https://github.com/isubit/suitcase_interim/wiki/Dropdown-Menus)
+* [Quick Menu](https://github.com/isubit/suitcase_interim/wiki/Quick-Menu)
+* [Responsive Grid](https://github.com/isubit/suitcase_interim/wiki/Responsive-Grid-for-Views)
+* [Suitcase Mega Panel](https://github.com/isubit/suitcase_interim/wiki/Suitcase-Mega-Panel)
+
+## Iowa State-specific Features
+
+* [Footer Menu](https://github.com/isubit/suitcase_interim/wiki/Footer-Blocks)
+* [Nimbus Sans Font](https://github.com/isubit/suitcase_interim/wiki/Nimbus-Sans-Font)
+* Social Menu
