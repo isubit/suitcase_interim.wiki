@@ -19,11 +19,3 @@ If you have drush installed you can do steps 1-4 with this code:
     unzip omega-7.x-3.x-dev.zip && rm omega-7.x-3.x-dev.zip 
     drush en omega suitcase_interim -y
     drush vset admin_theme seven
-
-## Upgrading from Suitcase
-
-Suitcase Interim is an entirely separate theme from Suitcase.
-
-The two themes can run side-by-side, but note that [suitcase_interim_frontpanel](https://github.com/isubit/suitcase_interim_frontpanel) (a module that works with Suitcase Interim) and [suitcase_frontpanel](https://github.com/isubit/suitcase_config) (a module that works with Suitcase) both interact with the same Panel and should not both be enabled at the same time.
-
-If you would like to uninstall Suitcase completely and use Suitcase Interim instead, follow these [uninstall instructions for Suitcase](https://github.com/isubit/suitcase/wiki/Uninstalling-Suitcase).
