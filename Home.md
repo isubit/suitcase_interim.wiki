@@ -5,6 +5,7 @@ This wiki documents theming features available in suitcase_interim.
 ## Setup
 
 * [Installation](https://github.com/isubit/suitcase_interim/wiki/Installation)
+* [Upgrading from Suitcase Classic](https://github.com/isubit/suitcase_interim/wiki/Upgrading-from-Suitcase-Classic)
 
 ## Features
 
