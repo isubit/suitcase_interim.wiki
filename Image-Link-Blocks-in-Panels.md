@@ -34,9 +34,14 @@ Codepen Demo: http://codepen.io/biology-it/pen/XMwVzB/
 ## Add Block to Mega Panels
 9. Open the Panel where the new Block will go
 10. Click the gear icon in the desired panel and select "Add content"
+![Screenshot of panels editing screen with the gear icon outlined](http://www.biology-it.iastate.edu/luggage_doc/files/page/images/image-links-1.png)
 11. Find your new Block under Custom blocks
+![Screenshot of the where to find the new block under custom blocks](http://www.biology-it.iastate.edu/luggage_doc/files/page/images/image-links-2.png)
 12. Select "Override title" and leave field blank
 13. Finish
 14. Update and Save your Panel changes
 
+## Notes
+* Choose an image size that will have the desired width and behavior on tablet and mobile screens. Recommended width is 750px. 
+* Icons are not required, and can be moved around in the `<h2`.
 
