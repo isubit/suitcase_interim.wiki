@@ -17,6 +17,15 @@ Codepen Demo: http://codepen.io/biology-it/pen/XMwVzB/
 1. Ensure you are using a content authoring text format that allows HTML input, and does not filter out `<div>`, `<i>`, or the class attribute.
 2. Create a block. Structure > Blocks > Add Block
 3. Insert the snippet in the Block body
+
+### Snippet
+    <div class="image-link link-red"><!-- Use desired classes -->
+        <a href="YOUR LINK URL">
+            <img src="YOUR IMAGE URL" alt="YOUR ALT TEXT">
+            <h2><i class="fa fa-YOUR-ICON"></i>YOUR LINK TEXT</h2>
+        </a>
+    </div>`
+
 4. Replace link url, image url, link text, and Font Awesome icon class
 
 ## Customization
