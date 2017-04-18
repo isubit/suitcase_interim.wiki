@@ -13,6 +13,7 @@ This wiki documents theming features available in suitcase_interim.
 * [Quick Menu](https://github.com/isubit/suitcase_interim/wiki/Quick-Menu)
 * [Responsive Grid](https://github.com/isubit/suitcase_interim/wiki/Responsive-Grid-for-Views)
 * [Suitcase Mega Panel](https://github.com/isubit/suitcase_interim/wiki/Suitcase-Mega-Panel)
+* [Image Link Blocks](https://github.com/isubit/suitcase_interim/wiki/Image-Link-Blocks-in-Panels)
 
 ## Iowa State-specific Features
 
