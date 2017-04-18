@@ -7,14 +7,14 @@ Codepen Demo: http://codepen.io/biology-it/pen/XMwVzB/
 `class="image-link link-red"`
 ![Option for an image with a colored button and icon below.](http://www.biology-it.iastate.edu/luggage_doc/files/page/images/image-link-1.png)
 
-`class="image-overlay`
+`class="image-overlay"`
 ![Option for an image with dark overlay caption](http://www.biology-it.iastate.edu/luggage_doc/files/page/images/image-link-2.png)
 
-`class="image-overlay overlay-full`
+`class="image-overlay overlay-full"`
 ![Option for an image with full with caption overlay](http://www.biology-it.iastate.edu/luggage_doc/files/page/images/image-link-3.png)
 
 ## Set Up
-1. Ensure you are using a content authoring text format that allows HTML input, and does not filter out <div>`<div>`, `<i>`, or the class attribute.
+1. Ensure you are using a content authoring text format that allows HTML input, and does not filter out `<div>`, `<i>`, or the class attribute.
 2. Create a block. Structure > Blocks > Add Block
 3. Insert the snippet in the Block body
 4. Replace link url, image url, link text, and Font Awesome icon class
