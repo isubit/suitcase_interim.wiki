@@ -17,5 +17,10 @@ Tables created in Views are not responsive by default. If a Views table would be
 1. Edit the View
 1. Add the `views-table-responsive` class in CSS Class under the Advanced tab 
 
+## Overflow
+Some tables are too wide for even very wide themes. To allow the table to scroll horizontally, add the 'views-table-overflow' class.
+1. Edit the View
+1. Add the `views-table-overflow` class in the CSS under the Advanced tab. Both this class and the `views-table-responsive` class can be applied to the same table
+
 
 
