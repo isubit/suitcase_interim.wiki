@@ -12,6 +12,7 @@ This wiki documents theming features available in suitcase_interim.
 * [Dropdown Menus](https://github.com/isubit/suitcase_interim/wiki/Dropdown-Menus)
 * [Quick Menu](https://github.com/isubit/suitcase_interim/wiki/Quick-Menu)
 * [Responsive Grid](https://github.com/isubit/suitcase_interim/wiki/Responsive-Grid-for-Views)
+* [Responsive Tables](https://github.com/isubit/suitcase_interim/wiki/Responsive-Tables)
 * [Suitcase Mega Panel](https://github.com/isubit/suitcase_interim/wiki/Suitcase-Mega-Panel)
 * [Image Link Blocks](https://github.com/isubit/suitcase_interim/wiki/Image-Link-Blocks-in-Panels)
 
