@@ -1,1 +1,1 @@
-Dropdown menus in the Main Menu are configured on a per-link basis. To show a menu link as a dropdown menu, visit the menu link edit page for that item and check the checkbox labeled "Show as expanded".
+Dropdown menus in the Main Menu are configured on a per-link basis. To show a menu link as a dropdown menu, visit the edit page for the menu link and check the checkbox labeled "Show as expanded".
