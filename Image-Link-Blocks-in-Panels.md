@@ -24,7 +24,7 @@ Codepen Demo: http://codepen.io/biology-it/pen/XMwVzB/
             <img src="YOUR IMAGE URL" alt="YOUR ALT TEXT">
             <h2><i class="fa fa-YOUR-ICON"></i>YOUR LINK TEXT</h2>
         </a>
-    </div>`
+    </div>
 
 4. Replace link url, image url, link text, and Font Awesome icon class
 
