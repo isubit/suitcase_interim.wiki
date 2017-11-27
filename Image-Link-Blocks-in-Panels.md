@@ -22,7 +22,7 @@ Codepen Demo: http://codepen.io/biology-it/pen/XMwVzB/
     <div class="image-link link-red"><!-- Use desired classes -->
         <a href="YOUR LINK URL">
             <img src="YOUR IMAGE URL" alt="YOUR ALT TEXT">
-            <h2><i class="fa fa-YOUR-ICON"></i>YOUR LINK TEXT</h2>
+            <h2><span class="fa fa-YOUR-ICON" aria-hidden="true"></span>YOUR LINK TEXT</h2>
         </a>
     </div>
 
