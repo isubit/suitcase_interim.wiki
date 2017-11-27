@@ -14,7 +14,7 @@ Codepen Demo: http://codepen.io/biology-it/pen/XMwVzB/
 ![Option for an image with full with caption overlay](http://www.biology-it.iastate.edu/luggage_doc/files/page/images/image-link-3.png)
 
 ## Set Up
-1. Ensure you are using a content authoring text format that allows HTML input, and does not filter out `<div>`, `<i>`, or the class attribute.
+1. Ensure you are using a content authoring text format that allows HTML input, and does not filter out `<div>`, `<span>`, or the class attribute.
 2. Create a block. Structure > Blocks > Add Block
 3. Insert the snippet in the Block body
 
