@@ -1,3 +1,9 @@
+Note: **Image Link Blocks have been replaced** with the [luggage_bean_card module](https://github.com/isubit/luggage_bean_card). This method is still supported, but we recommend switching to the module so you can take advantage of new features, bug fixes, and other updates.
+
+
+***
+
+
 [Suitcase Interim 1.0.6](https://github.com/isubit/suitcase_interim/releases) added CSS support for image link block HTML mini-templates, which are just right for Mega Panels. 
 
 Codepen Demo: http://codepen.io/biology-it/pen/XMwVzB/
