@@ -15,6 +15,7 @@ This wiki documents theming features available in suitcase_interim.
 * [Responsive Tables](https://github.com/isubit/suitcase_interim/wiki/Responsive-Tables)
 * [Suitcase Mega Panel](https://github.com/isubit/suitcase_interim/wiki/Suitcase-Mega-Panel)
 * [Content Blocks](https://github.com/isubit/suitcase_interim/wiki/Content-Blocks---Luggage_Bean-Modules)
+* [Media Card Layout] (https://github.com/isubit/suitcase_interim/wiki/Media-Card-Layout)
 
 ## Iowa State-specific Features
 
