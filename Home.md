@@ -17,6 +17,7 @@ This wiki documents theming features available in suitcase_interim.
 * [Content Blocks](https://github.com/isubit/suitcase_interim/wiki/Content-Blocks---Luggage_Bean-Modules)
 * [Media Card Layout](https://github.com/isubit/suitcase_interim/wiki/Media-Card-Layout)
 * [Show Tags Below All Content with Display Suite](https://github.com/isubit/suitcase_interim/wiki/Show-Tags-Below-All-Content)
+* [Numbered Slideshow](https://github.com/isubit/suitcase_interim/wiki/Numbered-Slideshow)
 
 ## Iowa State-specific Features
 
