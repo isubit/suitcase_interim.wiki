@@ -9,6 +9,7 @@ Sometimes we want to move Tags (or other fields) below all items in the Content 
 
 ## Create a Display Suite Block Region
 * Manage Display of your Content Type
+* Select something other than "default" display, such as "Full content"
 * A Display Suite layout must be selected to activate this functionality
 ![Layout selection is at the bottom of the Manage Display.](http://i68.tinypic.com/2dqlzdy.png)
 * Create a new Block region
