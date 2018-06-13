@@ -21,3 +21,11 @@ Mega Panels comes with the latest version of Suitcase_Interim and requires the D
 
 
 ![Example of panel arrangement](http://i65.tinypic.com/25tf7fr.png)
+
+## Borders
+
+Add a border to individual Panels panes by adding the `panel-pane-bordered` class to that pane.
+
+1. Click on the gear on the *pane* and select Style > Change.
+2. Select the 'Add Class' style
+3. Add the `panel-pane-bordered` class in the field and save.
