@@ -1,19 +1,23 @@
-Your suitcase_interim panels have a new option available: suitcase mega panel! This panel will adjust block width to the number of blocks within a row.
-You can have four panes in a row:
-![Four pane panel row: Yard and Garden news, Hort & Home pest news, Timely Topics, and Instagram Feed](http://imgur.com/I0lfL7o.png)
-You can have triptychs like this:
-![Example of a triptych: Content Development and Training Opportunities on the left, Recent News in the middle, and Upcoming Events on the far right](http://imgur.com/gucdlAk.png)
-Two blocks right to each other:
-![Two panes right next to each other: Monarch Research on the left and Recent News/Upcoming Events on the right](http://imgur.com/tnNX0TB.png)
-Or even one big pane:
-![Single pane of recent news](http://imgur.com/NXBcNFw.png)
+Suitcase_Interim includes a flexible Panels layout called **Mega Panels**. Mega Panels adjusts the width of panes in a given row depending on the number of panes rendered is no empty space.
 
-To select your panel, go to your panel's settings menu and click on the "Layout" tab. In the drop-down, select suitcase mega panel.
+## Structure
 
-![Select list with panel layout options](http://imgur.com/W3qBn0K.png)
+Mega Panels has two full width rows, and three rows with multiple columns. The column rows have six panes and is optimized for between two and four panes. The first and last panes in a row are Grow Panes, which will take up extra space. This allows, for example, a 2/3 column and 1/3 column. See the [Mega Panels interactive demo](https://codepen.io/biology-it/full/YNxWPo).
 
-If you're working with an existing panel, you'll get a big list of panel items to rearrange. You have five levels you can put your blocks in: top full (which is equivalent to the location of the announcement banner on suitcase_interim_frontpanel), top 1-4, middle 1-4, bottom 1-4, and bottom. This means that you can have a panel with up to five rows and up to four columns in each of the middle three rows. You can also place more than one block within a panel pane.
-![Example of panel arrangement](http://imgur.com/9EfnFd9.png)
+![Diagram of available Mega Panels panes](https://www.biology-it.iastate.edu/luggage_doc/files/resize/page/images/mega-panels-skeleton-600x663.png)
+
+[See examples of some Mega Panels layouts at Luggage Docs](https://www.biology-it.iastate.edu/luggage_doc/layouts)
+
+## How to set up
+
+Mega Panels comes with the latest version of Suitcase_Interim and requires the Drupal Panels module. 
+
+1. To change your panel, go to your panel's settings menu and click on the "Layout" tab. In the drop-down, select Suitcase: Mega Panels.
+
+![Select list with panel layout options](https://camo.githubusercontent.com/be3a2fa2162a186f0c8c1939f3c8e7583f22be27/687474703a2f2f696d6775722e636f6d2f573371426e304b2e706e67)
 
 
-Do note that the panel panes will adjust to the size of the content within. If you have a big block, it will scale accordingly.
+2. You can now add/remove/rearrange items in the Mega Panels panes. Remember, empty panes will not show up on the live page, and the other panes will grow to fill the available space.
+
+
+![Example of panel arrangement](http://i65.tinypic.com/25tf7fr.png)
