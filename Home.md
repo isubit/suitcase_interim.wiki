@@ -18,6 +18,7 @@ This wiki documents theming features available in suitcase_interim.
 * [Media Card Layout](https://github.com/isubit/suitcase_interim/wiki/Media-Card-Layout)
 * [Show Tags Below All Content with Display Suite](https://github.com/isubit/suitcase_interim/wiki/Show-Tags-Below-All-Content)
 * [Numbered Slideshow](https://github.com/isubit/suitcase_interim/wiki/Numbered-Slideshow)
+* [Megapanels Full Width Rows](https://github.com/isubit/suitcase_interim/wiki/Megapanels-Full-Width-Rows)
 
 ## Iowa State-specific Features
 
