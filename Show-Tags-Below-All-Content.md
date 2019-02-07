@@ -28,3 +28,5 @@ Note: This change applies to **every node of that Content Type using that View M
 
 ## Customization Per Node
 The above instructions apply this change on *every* node of that Content Type. To change it on a node-per-node basis may require the creation of a separate View Mode and apply it to individual node with the "View mode per node" option in Display Suite.
+
+It's easy to *hide* the Categories and Tabs per-node because it now behaves like any other block and where you can restrict where that block is shown.
