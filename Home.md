@@ -19,6 +19,7 @@ This wiki documents theming features available in suitcase_interim.
 * [Show Tags Below All Content with Display Suite](https://github.com/isubit/suitcase_interim/wiki/Show-Tags-Below-All-Content)
 * [Numbered Slideshow](https://github.com/isubit/suitcase_interim/wiki/Numbered-Slideshow)
 * [Megapanels Full Width Rows](https://github.com/isubit/suitcase_interim/wiki/Megapanels-Full-Width-Rows)
+* [WYSIWYG Link Buttons](https://github.com/isubit/suitcase_interim/wiki/Make-a-link-a-button-in-the-WYSIWYG)
 
 ## Iowa State-specific Features
 
