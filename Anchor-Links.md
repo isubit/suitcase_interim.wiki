@@ -21,3 +21,16 @@ html {
   scroll-padding-top: 100px;
 }
 ```
+
+## Instructions for content editors
+
+**Create an anchor**
+
+1. Place the cursor at the end of the line where you want the anchor
+2. Click the anchor icon in the WYSIWYG toolbar. Looks like a little flag.
+3. Use a unique id that would make sense if you saw it in a url
+
+**Make a link to the anchor**
+
+4. Make a link as usual, but choose 'Link to anchor in text' for Link Type
+5. Choose an anchor from the list. 
