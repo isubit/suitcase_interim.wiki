@@ -6,7 +6,7 @@
 4. `admin/config/content/formats/wysiwyg`
 5. WYSIWYG Filter tab
 6. We need to adjust the HTML attributes allowed on `a` elements: allow `a` without an `href`, and allow an `a` to have an `id`.
-7. Change `a[!href|target|title],` to `a[href|target|title|id],`
+7. Change `a[!href|target|title],` to `a[href|target|title|id|name],`
 
 ## Make sure the sticky menu doesn't cover the anchor
 
