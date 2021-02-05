@@ -11,9 +11,9 @@ Sometimes we want to move Tags (or other fields) below all items in the Content 
 * Manage Display of your Content Type
 * Select something other than "default" display, such as "Full content"
 * A Display Suite layout must be selected to activate this functionality, such as "one column"
-![Layout selection is at the bottom of the Manage Display.](http://i68.tinypic.com/2dqlzdy.png)
+![Layout selection is at the bottom of the Manage Display.]
 * Create a new Block region
-![Once you save, create a new block region in the last tab.](http://i63.tinypic.com/nef5ow.png)
+![Once you save, create a new block region in the last tab.]
 * Block regions must have unique names. This is the name that will appear in the Manage Display, and will be the title of the Block in Block Layout.
 * Move fields into the new Block region, right here in Manage Display.
 
